@@ -8,7 +8,8 @@ namespace ConsoleApp5
     {
         public static double F2(double x)
         {
-            return ((((Math.Log(3, x) + Math.Log(3, x)) / Math.Log(5, Math.Pow(x, 3))) + Math.Log(10, x)) + Math.Log(10, x)) / (Math.Log(5, x) - Math.Log(5, x));
+            double x1 = (((Math.Log(3, x) + Math.Log(3, x)) / Math.Log(5, Math.Pow(x, 3))) + Math.Log(10, x)) + Math.Log(10, x);
+            return  x1 / (Math.Log(5, x) - Math.Log(5, x));
         }
     }
 }
