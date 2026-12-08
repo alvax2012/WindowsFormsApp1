@@ -19,7 +19,8 @@ namespace ConsoleApp1
         [STAThread]
         static void Main()
         {
-            
+            //Вариант 1
+            //Создайте класс Phone
             Phone Phone1 = new Phone();
 
             Console.WriteLine($"Phone1: Number: {Phone1.Number}"); 
@@ -38,10 +39,42 @@ namespace ConsoleApp1
 
             Phone2.sendMessage("111", "222");
 
+            //Вариант 2. Создать класс Person
             Person Person1 = new Person();
             Person Person2 = new Person("Петров", 30);
             Person1.talk("111");
             Person1.talk("222 ");
+
+
+            //Вариант 3
+            //Создать класс "Матрица".
+            // Создание матриц
+            Matrix A = new Matrix(2, 2);
+            A[0, 0] = 1; A[0, 1] = 2;
+            A[1, 0] = 3; A[1, 1] = 4;
+
+            Matrix B = new Matrix(2, 2);
+            B[0, 0] = 5; B[0, 1] = 6;
+            B[1, 0] = 7; B[1, 1] = 8;
+
+            Console.WriteLine("Матрица A:");
+            A.Print();
+
+            Console.WriteLine("\nМатрица B:");
+            B.Print();
+
+            // Сложение
+            Console.WriteLine("\nA + B:");
+            Matrix C = A.Add(B);
+            C.Print();
+
+            // Умножение на число
+            Console.WriteLine("\nA * 2.5:");
+            Matrix D = A.MultiplyByNumber(2.5);
+            D.Print();
+
+
+
         }
     }
 
@@ -99,6 +132,8 @@ namespace ConsoleApp1
         }
     }
 
+//Вариант 2
+//Создать класс Person, который содержит
 
     public class Person
     {
